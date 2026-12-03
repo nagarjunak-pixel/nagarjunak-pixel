@@ -2,7 +2,7 @@
 
 *(Published across resumes, LinkedIn & GitHub as **Nagarjuna Kamireddy** · **Nagarjuna K**)*
 
-**Lead AI Architect | AI Solutions Architect | GenAI Lead — Agentic AI & RAG · Available Immediately**  
+**Head of AI & Enterprise AI Architecture | Distinguished Architect (Open CA L3) | ISB CDAIO · IEEE Senior Member · Available Immediately**  
 *22 years in enterprise data and AI: a decade of production ML and GenAI (John Deere, Persistent Systems, Vertiv), built on a decade embedded at client sites as an SAP BW / BPC / HANA consultant across India, Malaysia, Singapore, the UK, and the US.*
 
 - **Email:** `writetonagarjuna@gmail.com`
@@ -41,13 +41,14 @@
 - **Canonical Name & Published Variants:** Nagarjuna Reddy Kamireddy (`Nagarjuna Kamireddy` · `Nagarjuna K`)
 - **Total Experience:** **22 years** (`2004 – 2026`)
 - **Chronological Employment History (`MM/YYYY – MM/YYYY`):**
-  1. **John Deere** (Pune, India) — **AI Architect & Technical Lead (official title: Senior Data Scientist)** · **`01/2023 – 10/2026`** — Owned architecture, self-service AWS platform (Terraform, GitHub Actions), and delivery for a **12+ member team across 23+ AI initiatives** (**750K+ automated requests**, **42K+ hours saved** in FY26); built **StoneAge** engineering copilot, **6-agent Neo4j GraphRAG**, and **AIFlow** (`255` CI quality checks); sat on the **AI Governance Council** (NIST AI RMF / EU AI Act).
+  1. **John Deere** (Pune, India) — **Enterprise AI Architecture & Platform Lead — GenAI & Agentic AI** · **`01/2023 – 10/2026`** — Owned architecture, self-service AWS platform (Terraform, GitHub Actions), and delivery for a **12+ member team across 23+ AI initiatives** (**750K+ automated requests**, **42K+ hours saved** in FY26); built **StoneAge** engineering copilot, **6-agent Neo4j GraphRAG**, and **AIFlow** (`255` CI quality checks); sat on the **AI Governance Council** (NIST AI RMF / EU AI Act).
   2. **Persistent Systems** (Pune, India) — **Engineering Lead — Machine Learning** · **`01/2021 – 01/2023`** — Delivered client ML projects, MLOps, and secure database integrations across PIAM access recommendation, iDataCleanse identity deduplication, face recognition, VMS recommendation, VectorFlow POD, and Vertina NLP.
   3. **Vertiv** (Hyderabad, India) — **Data Scientist** · **`03/2020 – 01/2021`** — Production ML/DL models for compliance analytics and Customer 360 with AWS Athena query pushdown and Tableau dashboards.
   4. **Soham Global** (India) — **Software Engineer — Machine Learning** · **`03/2016 – 02/2020`** — Leakage-safe time-based forecasting, market-basket analysis, recommendation, and inventory tracking for finance and e-commerce clients.
   5. **GlaxoSmithKline (GSK)** (Brentford, United Kingdom) — **HANA Lead Consultant — Data Platform & Predictive Analytics** · **`02/2014 – 02/2016`** — In-database ML (PAL, APL, R) for forecasting and churn scoring; reduced MRP and financial consolidation batch runs from hours to minutes.
   6. **Earlier Enterprise Data & SAP Consulting (`2004 – 2014`):** **GSK India & HCL Axon UK** (`2012 – 2014`, HANA Consultant) · **PETRONAS Energy Trading & Deloitte, Kuala Lumpur** (`2011 – 2012`, HANA / BPC Architect — cut data load from `48 hours` to `12 minutes`) · **DHL, Symantec & Khaga, Malaysia · Singapore** (`2008 – 2011`, BPC / BusinessObjects Consultant) · **Lenovo, SEAL InfoTech & High Industries, Chennai · United States** (`2004 – 2008`, BW / BI Consultant).
-- **Certifications:** **AWS Certified Solutions Architect – Professional (SAP-C02)** · **NVIDIA-Certified Professional: Agentic AI (NCP-AAI)**
+- **Executive Education & Fellowships:** **Chief Digital and AI Officer (CDAIO) Programme — Indian School of Business (ISB)** · **Open Certified Architect (Open CA) Level 3: Distinguished Architect (The Open Group)** · **Senior Member, IEEE**
+- **AI Governance & Technical Certifications:** **ISO/IEC 42001 Senior Lead Implementer (PECB)** · **Artificial Intelligence Governance Professional (AIGP — IAPP)** · **AWS Certified Solutions Architect – Professional (SAP-C02)** · **AWS Certified Generative AI Developer – Professional (AIP-C01)** · **Claude Certified Architect – Professional (CCAR-P — Anthropic)** · **NVIDIA-Certified Professional: Agentic AI (NCP-AAI)** · **NVIDIA-Certified Professional: Generative AI LLMs (NCP-GENL)**
 - **Training:** Anthropic — Advanced Prompt Engineering, MCP (Advanced) · OpenAI — Agents & Workflows
 - **Education:** **M.Sc. (Integrated) Applied Science, IT — Periyar University · `1999 – 2004` · First Class**
 
