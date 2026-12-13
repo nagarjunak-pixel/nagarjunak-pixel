@@ -2,7 +2,8 @@
 
 *(Published across resumes, LinkedIn & GitHub as **Nagarjuna Kamireddy** · **Nagarjuna K**)*
 
-**Head of AI & Enterprise AI Architecture | Distinguished Architect (Open CA L3) | ISB CDAIO · IEEE Senior Member · Available Immediately**  
+**Principal & Distinguished AI Architect | Distributed Agentic Platforms, LLM Systems & AI Governance**  
+*ISB CDAIO · Open CA Level 3 Distinguished Architect (The Open Group) · Senior Member, IEEE · ISO/IEC 42001 · IAPP AIGP*  
 *22 years in enterprise data and AI: a decade of production ML and GenAI (LocalAI Media Network, John Deere, Persistent Systems, Vertiv), built on a decade embedded at client sites as an SAP BW / BPC / HANA consultant across India, Malaysia, Singapore, the UK, and the US.*
 
 - **Email:** `writetonagarjuna@gmail.com`
@@ -12,7 +13,7 @@
 
 ---
 
-### Selected Open-Source Systems (`10/10` CV Selected Projects + Systems Suite)
+### Flagship Open-Source AI Systems Architecture (C++20 · Security · SAP-MCP · FinOps)
 
 | Repository | Architecture & Engineering Scope | Verification & Runtime Stack |
 |---|---|---|
